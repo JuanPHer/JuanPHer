@@ -1,16 +1,40 @@
-## Hi there 👋
+<!-- IMAGEN DE BIENVENIDA / BANNER -->
+<p align="center">
+  <img src="URL_DE_TU_IMAGEN_AQUÍ" alt="Banner Data Analyst" width="100%">
+</p>
 
-<!--
-**JuanPHer/JuanPHer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Junior Data Analyst | Orientado al Sector Financiero & Fintech
 
-Here are some ideas to get you started:
+Apasionado por transformar datos brutos en insights estratégicos que impulsen la toma de decisiones financieras. Cuento con una sólida base en análisis estadístico, manipulación de grandes volúmenes de datos y visualización interactiva. Mi objetivo es optimizar procesos, identificar riesgos y descubrir oportunidades de negocio a través de los datos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Mi Stack Tecnológico
+
+*   **Análisis y Manipulación de Datos:** Python (Pandas, NumPy), SQL (PostgreSQL, MySQL).
+*   **Visualización de Datos / BI:** Power BI, Tableau, Matplotlib, Seaborn.
+*   **Finanzas y Negocio:** Modelado de datos financieros, Análisis de series temporales, KPIs de negocio (ROI, Churn, CAC).
+*   **Herramientas & Control de Versiones:** Git, GitHub, Excel (Avanzado).
+
+---
+
+### 📈 Proyectos Destacados
+
+#### 1. 
+*   **Descripción:** 
+*   **Tecnologías:** 
+*   **Impacto/Resultado:** 
+
+#### 2. 
+*   **Descripción:** 
+*   **Tecnologías:** 
+*   **Impacto/Resultado:** 
+
+#### 3. 
+*   **Descripción:** 
+*   **Tecnologías:**
+*   **Impacto/Resultado:** 
+
+---
+
+🚀 *Siempre dispuesto a aprender, colaborar en proyectos de código abierto y asumir nuevos retos analíticos.*
